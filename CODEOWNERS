@@ -1,0 +1,8 @@
+# Default owner for everything in this repository
+*                               @serve-robotics/dev-tools
+
+# Security baseline
+SEC-*                           @serve-robotics/security
+
+.github/workflows/security*     @serve-robotics/security
+CODEOWNERS                      @serve-robotics/security

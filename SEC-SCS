@@ -1,0 +1,8 @@
+# Default security classification
+*  SCS:1.0/SC:S/NE:C/PII:Y/SI:Y
+
+# Grounded-SAM-2 segmentation research fork used for auto-labeling: offline dev/research tooling, not deployed to robots or exposed to the network
+*  SCS:1.0/SC:N/NE:L/PII:N/SI:N
+
+# Default security workflows classification
+.github/workflows/security*  SCS:1.0/SC:M/NE:H/PII:Y/SI:Y
